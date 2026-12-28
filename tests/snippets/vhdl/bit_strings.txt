@@ -1,0 +1,58 @@
+---input---
+12SX"F0" & 8ux"3" & X"Z-"
+ub"10_XZ" & SB"1" & B""
+6SO"7" & uo"3" & O"0"
+1_6D"1_024" & d"0"
+8 & data & "1010"
+
+---tokens---
+'12SX"F0"'    Literal.Number.Hex
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'8ux"3"'      Literal.Number.Hex
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'X"Z-"'       Literal.Number.Hex
+'\n'          Text.Whitespace
+
+'ub"10_XZ"'   Literal.Number.Bin
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'SB"1"'       Literal.Number.Bin
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'B""'         Literal.Number.Bin
+'\n'          Text.Whitespace
+
+'6SO"7"'      Literal.Number.Oct
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'uo"3"'       Literal.Number.Oct
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'O"0"'        Literal.Number.Oct
+'\n'          Text.Whitespace
+
+'1_6D"1_024"' Literal.Number.Integer
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'d"0"'        Literal.Number.Integer
+'\n'          Text.Whitespace
+
+'8'           Literal.Number.Integer
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'data'        Name
+' '           Text.Whitespace
+'&'           Operator
+' '           Text.Whitespace
+'"1010"'      Literal.String
+'\n'          Text.Whitespace
