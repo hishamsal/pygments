@@ -478,9 +478,12 @@ class VhdlLexer(RegexLexer):
             (rf'{_digits}#{_based_digits}\.{_based_digits}#(?:e[+-]?{_digits})?', Number.Float),
             (rf'{_digits}#{_based_digits}(?:#(?:e\+?{_digits})?)?', Number.Integer),
             (rf'{_digits}\.{_digits}(?:e[+-]?{_digits})?', Number.Float),
+            # IEEE Std 1076-2019, 15.8. Match the optional length before
+            # the integer rule can consume it on its own.
+            (rf'(?:{_digits})?[us]?X"[^"\n]*"', Number.Hex),
+            (rf'(?:{_digits})?[us]?O"[^"\n]*"', Number.Oct),
+            (rf'(?:{_digits})?[us]?B"[^"\n]*"', Number.Bin),
+            (rf'(?:{_digits})?D"[\d_]*"', Number.Integer),
             (rf'{_digits}(?:e\+?{_digits})?', Number.Integer),
-            (r'X"[0-9a-f_]+"', Number.Hex),
-            (r'O"[0-7_]+"', Number.Oct),
-            (r'B"[01_]+"', Number.Bin),
         ],
     }
